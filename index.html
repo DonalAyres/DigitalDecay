@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artist Name — Work Title</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      overflow: hidden; /* everything stays within one screen */
+    }
+
+    body {
+      height: 100vh;
+      height: 100dvh; /* accounts for mobile browser bars */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: #f4f1ea;
+      color: #1a1a1a;
+      font-family: Georgia, "Times New Roman", serif;
+      text-align: center;
+    }
+
+    /* ---------- HEADER (artist name) ---------- */
+    header {
+      flex: 0 0 auto;
+      padding: 2vh 1rem 1.5vh;
+    }
+
+    .artist-name {
+      font-size: clamp(1.4rem, 3.5vh, 2.6rem);
+      font-weight: normal;
+      line-height: 1.1;
+    }
+
+
+    .artwork {
+      flex: 1 1 auto;
+      min-height: 0;          /* lets it shrink to fit 100vh */
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 1rem;
+    }
+
+    .artwork img,
+    .artwork .placeholder {
+      aspect-ratio: 1 / 1;
+      height: 100%;
+      max-height: 800px;
+      max-width: 100%;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+
+    .artwork .placeholder {
+      border: 2px dashed #999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #888;
+      font-family: system-ui, sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+
+    .statement {
+      flex: 0 1 auto;
+      max-width: 800px;
+      max-height: 18vh;
+      overflow-y: auto;       /* long statements scroll inside */
+      padding: 1.5vh 1rem;
+    }
+
+    .statement p {
+      font-size: clamp(0.85rem, 1.7vh, 1.05rem);
+      line-height: 1.55;
+      margin-bottom: 0.8em;
+    }
+
+    .statement p:last-child { margin-bottom: 0; }
+
+
+    footer {
+      flex: 0 0 auto;
+      width: 100%;
+      padding: 1vh 1rem;
+      border-top: 1px solid #d0ccc2;
+      font-family: system-ui, sans-serif;
+      font-size: 0.75rem;
+      color: #555;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    footer a { color: inherit; }
+    footer img { height: 20px; display: block; }
+  </style>
+</head>
+<body>
+
+
+  <header>
+    <h1 class="artist-name">Donal Ayres</h1>
+  </header>
+
+
+  <figure class="artwork">
+    <div class="placeholder"><img src="./Digital Decay_.gif" alt="Digital Decay"></div>
+  </figure>
+
+  <sectio></sectio>n class="statement">
+    <!-- Description here     -->
+    <p>Artist statement goes here. Describe the work, the ideas behind it, the process, and what you hope the viewer takes away.</p>
+    <p>If the statement runs long, this section scrolls on its own so the page stays one screen tall.</p>
+  </section>
+
+
+  <footer>
+
+    <a href="https://example.com">Digital Decay</a> © 2026 by <a href="https://example.com">Donal Ayres</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+  </footer>
+
+</body>
+</html>
